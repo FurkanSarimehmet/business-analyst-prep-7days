@@ -32,7 +32,7 @@ FROM employees;
 SELECT department 
 FROM employees
 GROUP BY department
-HAVING COUNT(*) > 1;
+HAVING COUNT(*) >= 3;
 
 -- 10. Maasi 4000 ile 7000 arasinda olanlari getir (BETWEEN ile)
 SELECT name, salary
